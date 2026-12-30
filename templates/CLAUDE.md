@@ -8,7 +8,7 @@
 - **Platform mặc định: iOS + iPadOS, deployment target 17.0** — áp dụng cho MỌI target (app, Tests, UITests): `IPHONEOS_DEPLOYMENT_TARGET = 17.0`, `TARGETED_DEVICE_FAMILY = "1,2"`, `SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"`, `SDKROOT = iphoneos`. Dùng luôn, không hỏi lại người dùng; chỉ đổi khi người dùng nói — Claude không tự đổi.
 - Devices: iPhone, iPhone Duo, iPad
 - Database local mặc định: **SwiftData** (không dùng Core Data / Realm / SQLite wrapper trừ khi dự án đã có sẵn).
-- SDK chung (không cài sẵn, thêm khi feature cần và luôn được ưu tiên): AdsKit, AnalyticsKit, NetworkSDK, PurchaseKit, Kingfisher — xem `.claude/rules/integrations.md`. Debug dùng link GitHub; chuẩn bị release thì gộp 4 SDK private vào app bằng `/sdk-vendor`.
+- SDK chung (không cài sẵn, thêm khi feature cần và luôn được ưu tiên): AdsKit, AnalyticsKit, NetworkSDK, PurchaseKit, Kingfisher — xem `.claude/rules/integrations.md`. 4 SDK private luôn chép source vào `Core/SDK/` bằng `/sdk-vendor`, version ghi ở `docs/SDK-in-app.md`; không add package.
 - Architecture: MVVM + feature-first
 - Scheme chính: xem `.claude/ios.env`
 

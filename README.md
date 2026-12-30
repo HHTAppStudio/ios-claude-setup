@@ -42,8 +42,8 @@ Plugin này thuần shell script — không cần Node/MCP, hoạt động cả 
 | `/run` | Build + chạy app trên simulator, chụp screenshot để Claude kiểm tra UI. `--device "iPhone Duo"` chạy trên máy khác `SIM_DEVICE` |
 | `/clean` | Xoá DerivedData của worktree + dọn log cũ (khi nghi lỗi cache) |
 | `/feature-new <Tên>` | Scaffold feature mới theo chuẩn MVVM + convention có sẵn của dự án |
-| `/sdk-check` | So version SDK private app đang dùng (SPM hoặc đã gộp) với bản mới nhất trên GitHub |
-| `/sdk-vendor [Kit]` | Gộp SDK private vào source app trước khi release, hoặc cập nhật SDK đã gộp |
+| `/sdk-check` | So version SDK private app trong app với bản mới nhất trên GitHub |
+| `/sdk-vendor <Kit>` | Đưa SDK private vào source app ngay khi cần dùng, hoặc cập nhật lên bản mới; ghi version ở `docs/SDK-in-app.md` |
 | `/wt-new <tên>` | Tạo worktree + branch `claude/<tên>` để làm song song |
 | `/wt-list` | Trạng thái các worktree (ahead/behind, đã merge chưa) |
 | `/wt-merge <tên>` | Review → rebase → build verify → merge --no-ff |
